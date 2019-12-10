@@ -25,12 +25,12 @@ You can also set the target_os and target_arch for init and build using:
     npm config set target_arch arm
        
 #                                                                                                          :(brave)تثبيت بريف
-                                                                                             :لبناء محرك بريف عليك تنفيذ الخطوات الآتيه  
-                                                                                                        :اول خطوه هي التنفيذ الآتي
+###                                                                                          :لبناء محرك بريف عليك تنفيذ الخطوات الآتيه  
+###                                                                                                     :اول خطوه هي التنفيذ الآتي
     
-     `# start the debug compile`
-     `npm run build`
-                                                                                          (هذي الخطوه ستستغرق ثلاث ساعات على الاقل)
+     # start the debug compile
+     npm run build
+###                                                                                       (هذي الخطوه ستستغرق ثلاث ساعات على الاقل)
 
 ```This particular repository is being managed by Team reusable dental floss for CSE-2400.```
 
