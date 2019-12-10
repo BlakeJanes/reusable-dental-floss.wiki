@@ -28,8 +28,8 @@ You can also set the target_os and target_arch for init and build using:
                                                                                              :لبناء محرك بريف عليك تنفيذ الخطوات الآتيه  
                                                                                                         :اول خطوه هي التنفيذ الآتي
     
-     # start the debug compile
-     npm run build
+     `# start the debug compile`
+     `npm run build`
                                                                                           (هذي الخطوه ستستغرق ثلاث ساعات على الاقل)
 
 ```This particular repository is being managed by Team reusable dental floss for CSE-2400.```
