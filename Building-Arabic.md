@@ -1,10 +1,11 @@
 # خطوات التثبيت
 
-## Install prerequisites:
-follow the instructions in your platform:
-- [macOS](https://github.com/brave/brave-browser/wiki/macOS-Development-Environment)
-- [Windows](https://github.com/brave/brave-browser/wiki/Windows-Development-Environment)
-- [Linux/Android](https://github.com/brave/brave-browser/wiki/Linux-Development-Environment)
+###                                                                                                             :تثبيت المتطلبات
+###                                                                             .يجب عليك تثبيت المتطلبات قبل البدء في عمليه التثبيت الاساسيه
+###                                                                                     اضغط على نظام التشغيل الخاص بك، واتبع الخطوات
+- [macOS]نظام تشغيل ابل(https://github.com/brave/brave-browser/wiki/macOS-Development-Environment)
+- [Windows] نظام التشغيل وندوز(https://github.com/brave/brave-browser/wiki/Windows-Development-Environment)
+- [Linux/Android] نظام التشغيل لينوكس واندرويد(https://github.com/brave/brave-browser/wiki/Linux-Development-Environment)
 
 # Clone and initialize the repo
 
@@ -32,7 +33,31 @@ You can also set the target_os and target_arch for init and build using:
      npm run build
 ###                                                                                       (هذي الخطوه ستستغرق ثلاث ساعات على الاقل)
 
-```This particular repository is being managed by Team reusable dental floss for CSE-2400.```
+###                                                                                                          :ثم نفذ الخطوه الآتيه
+
+     # start the release compile
+     npm run build Release
+
+###                                                                :في حال ان الخطوه الأخيره اخذت الكثير من الوقت يمكنك تنفيذ الآتي لتسريع الخطوه
+
+     npm run build -- Release --debug_build=true --official_build=false
+
+#                                                                                                         :(brave)تشغيل بريف
+###                                                                              :لتثبيت التعديلات التي اجريتها على المحرك نفذ الخطوات الآتيه
+
+   npm start
+
+###                                                                                           :بعد الأنتهاء من الخطوه الماضيه، نفذ التالي
+
+  npm start Release
+
+#                                                                                                                :تحديث الحِزم
+
+###                                                                                         :نفذ الخطوه الآتيه لنتزيل اخر التحديثات للحِزم
+
+      npm run sync -- --all
+### (ملاحظه:الحزم المنزله ستغير في ملفات الحِزم القديمه)
+
 
 This repository holds the build tools needed to build the Brave desktop browser for macOS, Windows, and Linux.  In particular, it fetches and syncs code from the projects we define in `package.json` and `src/brave/DEPS`:
 
