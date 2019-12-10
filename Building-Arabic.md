@@ -5,7 +5,7 @@
 ###                                                                                     اضغط على نظام التشغيل الخاص بك، واتبع الخطوات
 - [macOS](https://github.com/BlakeJanes/reusable-dental-floss/wiki/%5BmacOS%5D%D8%A7%D9%84%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D8%A8%D9%84) نظام تشغيل ابل
 - [Windows](https://github.com/BlakeJanes/reusable-dental-floss/wiki/Windows%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%88%D9%86%D8%AF%D9%88%D8%B2) نظام تشغيل وندوز
-- [Linux/Android](https://github.com/brave/brave-browser/wiki/Linux-Development-Environment) نظام تشغيل لينوكس واندرويد
+- [Linux/Android](https://github.com/BlakeJanes/reusable-dental-floss/wiki/Linux-Android-%D9%85%D8%AA%D8%B7%D9%84%D8%A8%D8%A7%D8%AA-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%84%D9%8A%D9%86%D9%88%D9%83%D8%B3-%D9%88%D8%A7%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF) نظام تشغيل لينوكس واندرويد
 
 # تنزيل الملفات وتثبيها
 
