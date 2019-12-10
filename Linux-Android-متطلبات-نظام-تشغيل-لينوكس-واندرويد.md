@@ -5,7 +5,9 @@
    - nodejs نود 
    - npm 
 
-> https://yarnpkg.com/lang/en/docs/install/. :لكن يمكنك تحميل يارن من هنا (yarn) افضل من تثبيت يارن  npm تثبيت 
+>  :لكن يمكنك تحميل يارن من هنا (yarn) افضل من تثبيت يارن npm تثبيت
+
+ https://yarnpkg.com/lang/en/docs/install/.
 
  :عليك تنفيذ الآتي (ubuntu) اذا كنت تستخدم يوبنتو 
 
