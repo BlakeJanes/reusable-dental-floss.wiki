@@ -11,12 +11,12 @@ follow the instructions in your platform:
 
 Once you have the prerequisites installed, you can get the code and initialize the build environment.
        
-`git clone git@github.com:brave/brave-browser.git
-cd brave-browser
-npm install
-# this takes 30-45 minutes to run
-# the Chromium source is downloaded which has a large history
-npm run init`
+    git clone git@github.com:brave/brave-browser.git
+    cd brave-browser
+    npm install
+    this takes 30-45 minutes to run
+    the Chromium source is downloaded which has a large history
+    npm run init
 
 brave-core based android builds should use `npm run init -- --target_os=android --target_arch=arm` (or whatever cpu type you want to build for)
 
