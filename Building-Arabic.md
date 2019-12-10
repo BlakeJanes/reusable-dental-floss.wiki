@@ -24,7 +24,7 @@ You can also set the target_os and target_arch for init and build using:
     npm config set target_os android
     npm config set target_arch arm
        
-# Build brave
+#                                                                                                          :(brave)تثبيت بريف
 
 
 
