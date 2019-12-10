@@ -25,7 +25,7 @@
     npm run init -- --target_os=android --target_arch=arm
 
        
-#                                                                                                          :(brave)تثبيت بريف
+#                                                                                                         (brave)تثبيت بريف
 ###                                                                                          :لبناء محرك بريف عليك تنفيذ الخطوات الآتيه  
 ###                                                                                                     :اول خطوه هي تنفيذ الآتي
     
@@ -42,7 +42,7 @@
 
      npm run build -- Release --debug_build=true --official_build=false
 
-#                                                                                                         :(brave)تشغيل بريف
+#                                                                                                         (brave)تشغيل بريف
 ###                                                                              :لتثبيت التعديلات التي اجريتها على المحرك نفذ الخطوات الآتيه
 
      npm start
@@ -51,7 +51,7 @@
 
      npm start Release
 
-#                                                                                                                :تحديث الحِزم
+#                                                                                                                تحديث الحِزم
 
 ###                                                                                         :نفذ الخطوه الآتيه لنتزيل اخر التحديثات للحِزم
 
