@@ -22,7 +22,7 @@ https://yarnpkg.com/lang/en/docs/install/.
 [Wiki](https://github.com/brave/brave-browser/wiki) :بعد انتهائك من الخطوات الماضيه، يمكنك الآن متابعة من هنا
 
 ## تشغيل بريف
-    stderr:لأن هناك مشاكل في تشغيل بريف عند الدخول الى هذا الملف  ،`cmd.exe` افضل طريقه لتشغيل بريف هي عن طريق 
+stderr:لأن هناك مشاكل في تشغيل بريف عند الدخول الى هذا الملف  ،`cmd.exe` افضل طريقه لتشغيل بريف هي عن طريق 
 ## مشاكل التثبيت 
 [Checking out and Building Chromium on Windows](https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md) :اذا كنت تعاني من مشاكل اضافيه في التثبيت يمكنك الدخول الى هنا
 
